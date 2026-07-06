@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Public Deployments</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        background: #0d1117;
+        color: #f0f6fc;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), transparent 34rem),
+          linear-gradient(135deg, #0d1117 0%, #111827 54%, #1f2937 100%);
+      }
+
+      main {
+        width: min(1040px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(32px, 6vw, 64px);
+        letter-spacing: 0;
+      }
+
+      p {
+        color: #c9d1d9;
+        line-height: 1.7;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        margin-top: 36px;
+      }
+
+      a.card {
+        display: grid;
+        min-height: 180px;
+        padding: 22px;
+        border: 1px solid rgba(148, 163, 184, 0.24);
+        border-radius: 8px;
+        background: rgba(15, 23, 42, 0.72);
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a.card:hover {
+        border-color: rgba(56, 189, 248, 0.7);
+        transform: translateY(-2px);
+      }
+
+      .card span {
+        align-self: end;
+        color: #67e8f9;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Public Deployments</h1>
+      <p>三个桌面交付物已经整理为可公开访问的静态页面。选择下面入口查看对应内容。</p>
+      <section class="grid" aria-label="Deployment links">
+        <a class="card" href="./securify-hero/">
+          <div>
+            <h2>Securify Hero</h2>
+            <p>安全产品视觉首屏构建产物。</p>
+          </div>
+          <span>Open</span>
+        </a>
+        <a class="card" href="./fitness-fatloss-video/">
+          <div>
+            <h2>Fitness Fat Loss Video</h2>
+            <p>减脂科普视频与关键帧交付物。</p>
+          </div>
+          <span>Open</span>
+        </a>
+        <a class="card" href="./rainy-typewriter/">
+          <div>
+            <h2>Rainy Typewriter</h2>
+            <p>雨夜玻璃水珠打字体验。</p>
+          </div>
+          <span>Open</span>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
+

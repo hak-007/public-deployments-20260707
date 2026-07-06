@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitness Fat Loss Myths</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        background: #101418;
+        color: #f8fafc;
+      }
+
+      body {
+        margin: 0;
+        background: #101418;
+      }
+
+      main {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 32px 0 56px;
+      }
+
+      a {
+        color: #38bdf8;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: end;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(28px, 5vw, 48px);
+        letter-spacing: 0;
+      }
+
+      video {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #000;
+        border-radius: 8px;
+      }
+
+      .actions,
+      .frames {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-top: 20px;
+      }
+
+      .action,
+      figure {
+        margin: 0;
+        padding: 14px;
+        border: 1px solid rgba(148, 163, 184, 0.22);
+        border-radius: 8px;
+        background: rgba(15, 23, 42, 0.72);
+      }
+
+      figure img {
+        width: 100%;
+        display: block;
+        border-radius: 6px;
+      }
+
+      figcaption {
+        margin-top: 10px;
+        color: #cbd5e1;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Fitness Fat Loss Myths</h1>
+          <p>45 秒横屏减脂科普视频交付物。</p>
+        </div>
+        <a href="../">Back</a>
+      </header>
+
+      <video controls preload="metadata" poster="frame-1320-summary.png">
+        <source src="FitnessFatLossMyths.mp4" type="video/mp4" />
+      </video>
+
+      <section class="actions" aria-label="Download links">
+        <a class="action" href="FitnessFatLossMyths.mp4" download>下载 MP4</a>
+        <a class="action" href="README.md">查看 README</a>
+        <a class="action" href="voiceover-script.txt">查看旁白脚本</a>
+      </section>
+
+      <section class="frames" aria-label="Key frames">
+        <figure>
+          <img src="frame-030.png" alt="Frame 30" />
+          <figcaption>Frame 030</figcaption>
+        </figure>
+        <figure>
+          <img src="frame-450.png" alt="Frame 450" />
+          <figcaption>Frame 450</figcaption>
+        </figure>
+        <figure>
+          <img src="frame-1050.png" alt="Frame 1050" />
+          <figcaption>Frame 1050</figcaption>
+        </figure>
+        <figure>
+          <img src="frame-1320-summary.png" alt="Summary frame" />
+          <figcaption>Summary Frame</figcaption>
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>
+
